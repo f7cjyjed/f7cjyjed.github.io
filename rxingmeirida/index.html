@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>r星每日大赛主题大赛寸止_每日主题挑战_寸止赛制解析</title>
+<meta name="description" content="r星每日大赛主题大赛寸止官方站，汇总每日主题挑战、寸止赛制规则、热门榜单与玩家心得，助你高效参与r星每日大赛主题大赛。">
+<meta name="keywords" content="r星每日大赛,主题大赛,寸止,每日挑战,主题挑战,寸止赛制">
+<meta name="author" content="r星每日大赛主题大赛寸止">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.rstar-daily-cunzhi.example/">
+<meta property="og:title" content="r星每日大赛主题大赛寸止_每日主题挑战_寸止赛制解析">
+<meta property="og:description" content="r星每日大赛主题大赛寸止官方站，汇总每日主题挑战、寸止赛制规则、热门榜单与玩家心得。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-dark:#2334c9;
+  --brand-soft:#e8ecff;
+  --accent:#ff6b4a;
+  --accent-soft:#fff0eb;
+  --ink:#1b2140;
+  --ink-2:#4a5378;
+  --line:#dfe3f2;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,48,120,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(22px,2.2vw,32px)}
+h3{font-size:clamp(17px,1.2vw,20px)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:.6rem;top:.6rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(16px,1.5vw,20px);letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:4px;
+  background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .55rem;cursor:pointer;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px}
+.nav{display:none}
+.nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;
+}
+.search input{
+  width:100%;min-width:0;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.search button{
+  border:0;border-radius:999px;padding:.5rem .9rem;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.9rem;transition:background .2s;
+}
+.search button:hover{background:var(--brand-dark)}
+.nav.open{display:block;width:100%;padding-bottom:.6rem}
+@media(min-width:900px){
+  .nav{display:block;margin-left:auto}
+  .nav-toggle{display:none}
+  .search{order:3;margin-left:.4rem;max-width:250px}
+  .nav.open{width:auto;padding:0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef1ff 0%,#fff 45%,#fff2ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  background:radial-gradient(circle at 30% 30%,rgba(61,90,254,.22),transparent 70%);border-radius:50%;
+}
+.hero-grid{
+  display:grid;gap:2rem;padding:clamp(2rem,5vw,4rem) 0;align-items:center;
+  grid-template-columns:1fr;
+}
+@media(min-width:880px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem}
+}
+.eyebrow{
+  display:inline-block;padding:.25em .8em;border-radius:999px;background:var(--accent-soft);
+  color:#b13a1c;font-weight:700;font-size:.82rem;letter-spacing:.5px;
+}
+.hero h1{font-size:clamp(26px,4vw,44px);margin:.5em 0 .4em;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(15px,1.2vw,18px);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7em 1.4em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(61,90,254,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.84rem;color:var(--ink-2);background:#fbfcff;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.6rem}
+@media(min-width:520px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:clamp(18px,2vw,24px);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 4px 14px rgba(36,48,120,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cffb}
+.card .tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.2em .8em;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;flex:1}
+.card .meta{font-size:.82rem;color:#7a83a8;margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.6rem}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4em 1em;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-2);text-align:center}
+
+/* rules table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f4f6ff;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafbff}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));list-style:none;padding:0;margin:0}
+.steps li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.1rem 1.1rem;box-shadow:0 4px 14px rgba(36,48,120,.05);
+}
+.steps li::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-.9rem;left:1.1rem;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.82rem;border-radius:999px;padding:.25em .7em;
+}
+.steps h3{font-size:1.02rem;margin-bottom:.35em}
+.steps p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* ranking */
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.rank-item{
+  display:flex;align-items:center;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem 1rem;transition:border-color .2s,transform .2s;
+}
+.rank-item:hover{border-color:#c6cffb;transform:translateX(3px)}
+.rank-no{
+  width:2rem;height:2rem;flex:0 0 auto;display:grid;place-items:center;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;
+}
+.rank-item:nth-child(1) .rank-no{background:#fff3cd;color:#8a5b00}
+.rank-item:nth-child(2) .rank-no{background:#e8eefc;color:#37518c}
+.rank-item:nth-child(3) .rank-no{background:#ffe9e1;color:#a84122}
+.rank-main{flex:1;min-width:0}
+.rank-main strong{display:block;font-size:.98rem}
+.rank-main small{color:var(--ink-2);font-size:.84rem}
+.rank-score{font-weight:800;color:var(--brand-dark);font-size:.95rem;white-space:nowrap}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f7f9ff}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* interaction bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.act.liked{background:var(--accent-soft);border-color:#ffc9b8;color:#b13a1c}
+.act.saved{background:var(--brand-soft);border-color:#bfc9fb;color:var(--brand-dark)}
+
+/* comments */
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.8rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+}
+.comment header{display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;color:var(--ink-2);margin-bottom:.3rem}
+.comment h4{margin:0;font-size:.95rem;color:var(--ink)}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.comment-extra{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.88rem}
+.comment.open .comment-extra{display:block}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2140;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(21,27,64,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.25);max-height:85vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0}
+.modal-panel p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  float:right;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.25rem .6rem;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal-close:hover{border-color:var(--brand);color:var(--brand-dark)}
+.form-row{display:grid;gap:.5rem;margin:1rem 0}
+.form-row label{font-size:.88rem;font-weight:700}
+.form-row input,.form-row textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+
+/* footer */
+footer{background:#171d3b;color:#c3cae6;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+footer a{color:#c3cae6}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#93a0c9;
+}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(61,90,254,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"r星每日大赛主题大赛寸止",
+  "alternateName":["r星每日大赛","主题大赛","寸止"],
+  "url":"https://www.rstar-daily-cunzhi.example/",
+  "inLanguage":"zh-CN",
+  "description":"r星每日大赛主题大赛寸止官方站，汇总每日主题挑战、寸止赛制规则、热门榜单与玩家心得，助你高效参与r星每日大赛主题大赛。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"r星每日大赛主题大赛寸止",
+    "url":"https://www.rstar-daily-cunzhi.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.rstar-daily-cunzhi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">r星每日大赛<span>寸止</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于大赛</a></li>
+        <li><a href="#themes">每日主题</a></li>
+        <li><a href="#rules">寸止赛制</a></li>
+        <li><a href="#flow">参赛流程</a></li>
+        <li><a href="#rank">榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索主题关键词" aria-label="搜索主题关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">每日更新 · 主题挑战</span>
+      <h1 id="heroTitle">r星每日大赛主题大赛寸止，<em>每天一场主题挑战</em></h1>
+      <p class="lead">r星每日大赛以“每日一主题、寸止有度”为核心，围绕主题大赛的创作、打磨与限时提交建立完整赛制。无论你是第一次接触寸止规则的新手，还是连续打卡的资深参与者，都能在这里找到当天主题、评分维度与评审反馈。我们相信，稳定的每日训练比偶然的高分更能塑造真正的节奏感。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#themes">查看今日主题</a>
+        <a class="btn btn-ghost" href="#rules">了解寸止赛制</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="dayCount">365</b><span>连续开放天数</span></div>
+        <div class="stat"><b>128</b><span>已上线主题</span></div>
+        <div class="stat"><b>24h</b><span>单场挑战时长</span></div>
+        <div class="stat"><b>6</b><span>评审评分维度</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="玩家在屏幕前参与r星每日大赛主题挑战的实拍场景" loading="eager" width="900" height="600">
+      <figcaption>r星每日大赛主题大赛寸止现场：主题公布后进入限时创作与寸止提交阶段。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">ABOUT</div>
+      <h2 id="aboutTitle">什么是 r星每日大赛主题大赛寸止</h2>
+      <p>r星每日大赛主题大赛寸止是一套面向大众参与的每日主题挑战体系。它把一次大型主题大赛拆解为每天一个可完成的单元：当天公布主题，参与者在规定窗口内完成创作、调试与提交，并在寸止机制下学会“在该停的地方停下”。寸止并非简单的提前结束，而是对节奏、判断与自控力的综合考验，也是每日主题挑战最鲜明的特色。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">每日主题</span>
+        <h3>一天一题，聚焦单点</h3>
+        <p>每天只发布一个主题，避免多任务干扰。主题涵盖画面构图、玩法设计、节奏把控与故事表达等方向，参与者可围绕同一主题横向比较，快速积累可复用的经验。</p>
+      </article>
+      <article class="card">
+        <span class="tag">寸止机制</span>
+        <h3>节奏感优先于堆料</h3>
+        <p>寸止要求在限定节点停下并提交当前状态，评审会关注你在停止瞬间的判断依据。懂得收束的作品往往比无穷扩展的作品更耐看，这也是每日大赛反复强调的创作观。</p>
+      </article>
+      <article class="card">
+        <span class="tag">公开评审</span>
+        <h3>六维度透明打分</h3>
+        <p>完成度、主题契合、节奏控制、创意表达、稳定性与寸止执行，六个维度构成完整评分表。每个维度都有清晰说明，参与者可以在提交前逐项自查。</p>
+      </article>
+      <article class="card">
+        <span class="tag">持续激励</span>
+        <h3>连续打卡与段位成长</h3>
+        <p>连续参与天数、主题完成数与寸止成功率共同组成成长曲线。榜单不仅奖励单场高分，也鼓励稳定输出，让每日主题挑战形成长期习惯。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="themes" class="alt" aria-labelledby="themesTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">THEMES</div>
+      <h2 id="themesTitle">近期每日主题大赛一览</h2>
+      <p>以下为近期开放的 r星每日大赛主题，按发布时间排列。点击标签可筛选不同方向的主题，使用上方搜索框可直接匹配标题与说明文字。每个主题都附带寸止节点建议，帮助你在合适的时机停止扩展并提交作品。</p>
+    </div>
+    <div class="chips" role="group" aria-label="主题方向筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="画面" aria-pressed="false">画面</button>
+      <button class="chip" data-filter="节奏" aria-pressed="false">节奏</button>
+      <button class="chip" data-filter="玩法" aria-pressed="false">玩法</button>
+      <button class="chip" data-filter="叙事" aria-pressed="false">叙事</button>
+    </div>
+    <div class="grid" id="themeGrid">
+      <article class="card" data-cat="画面">
+        <span class="tag">画面</span>
+        <h3>城市夜色的一分钟</h3>
+        <p>以夜色城市为背景，在一分钟内完成构图与光影表达。寸止节点建议设在主体轮廓清晰、氛围已建立之后，避免过度添加粒子与灯光。</p>
+        <div class="meta">发布时间：2026-12-03</div>
+      </article>
+      <article class="card" data-cat="节奏">
+        <span class="tag">节奏</span>
+        <h3>三段式情绪推进</h3>
+        <p>用三个递进段落完成情绪曲线，重点考察节奏把握。寸止执行要求在高潮前主动收束，让留白成为表达的一部分，而非等到情绪耗尽。</p>
+        <div class="meta">发布时间：2026-12-02</div>
+      </article>
+      <article class="card" data-cat="玩法">
+        <span class="tag">玩法</span>
+        <h3>一屏可读的小规则</h3>
+        <p>设计一条能在一屏内讲清的核心规则，并在寸止节点验证规则是否自洽。评审关注规则的独特性与上手成本，反对堆叠说明文字。</p>
+        <div class="meta">发布时间：2026-12-01</div>
+      </article>
+      <article class="card" data-cat="叙事">
+        <span class="tag">叙事</span>
+        <h3>无对白的十秒瞬间</h3>
+        <p>不借助台词，仅靠画面与节奏讲述一个完整瞬间。寸止节点设置在信息传达完成、情绪尚未下滑的位置，考验创作者的判断力。</p>
+        <div class="meta">发布时间：2026-11-30</div>
+      </article>
+      <article class="card" data-cat="画面">
+        <span class="tag">画面</span>
+        <h3>低饱和下的主色克制</h3>
+        <p>全画面限制主色数量，训练色彩管理能力。寸止节点以色彩关系成立为准，强调停手的勇气，而非继续寻找更多颜色。</p>
+        <div class="meta">发布时间：2026-11-29</div>
+      </article>
+      <article class="card" data-cat="节奏">
+        <span class="tag">节奏</span>
+        <h3>静与动的交替循环</h3>
+        <p>用两到三个静动交替段落建立呼吸感。寸止节点建议设在第二个循环结束处，避免重复结构拖长整体节奏。</p>
+        <div class="meta">发布时间：2026-11-28</div>
+      </article>
+    </div>
+    <p class="empty" id="themeEmpty">暂时没有匹配的主题，试试更换关键词或切换筛选标签。</p>
+
+    <div class="action-bar">
+      <button class="act" id="likeBtn" aria-pressed="false">👍 赞同 <span id="likeCount">328</span></button>
+      <button class="act" id="saveBtn" aria-pressed="false">🔖 收藏主题</button>
+      <button class="act" id="copyBtn">🔗 复制链接</button>
+      <button class="act" id="shareBtn">📣 分享本页</button>
+      <button class="act" id="reportBtn">🚩 反馈建议</button>
+    </div>
+  </div>
+</section>
+
+<section id="rules" aria-labelledby="rulesTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">RULES</div>
+      <h2 id="rulesTitle">寸止赛制规则详解</h2>
+      <p>寸止是 r星每日大赛主题大赛的核心规则。理解它，才能真正用好每日主题挑战给予的成长空间。下面从参与资格、提交节点、评分权重与违规判定四个方面完整说明。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="skip">寸止赛制规则与评分权重对照表</caption>
+        <thead>
+          <tr><th scope="col">项目</th><th scope="col">规则说明</th><th scope="col">权重</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>参与资格</td><td>年满相应年龄要求、账号状态正常即可参加当日主题，无需额外报名费。</td><td>门槛</td></tr>
+          <tr><td>主题获取</td><td>每日固定时间公布主题，公布后进入限时创作窗口，窗口内可多次保存但仅可提交一次。</td><td>必选</td></tr>
+          <tr><td>寸止节点</td><td>提交时作品需处于“主动停止”状态，评审将核对停止位置与主题表达的完成度关系。</td><td>20%</td></tr>
+          <tr><td>主题契合</td><td>作品需清晰回应当日主题关键词，偏离主题将被扣分，重复套路化表达不予加分。</td><td>20%</td></tr>
+          <tr><td>节奏控制</td><td>考察推进速度与信息密度，过快导致信息不足、过慢导致冗余均影响得分。</td><td>20%</td></tr>
+          <tr><td>完成度</td><td>提交状态需完整可读，允许留白，但不接受明显未完成的拼接与占位内容。</td><td>15%</td></tr>
+          <tr><td>创意表达</td><td>鼓励在当天主题内提出个人视角，原创思路优先于对热门方案的复刻。</td><td>15%</td></tr>
+          <tr><td>稳定性</td><td>相同条件下多次表现的一致程度，连续参与者的稳定性会被加权统计。</td><td>10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1.2rem;color:var(--ink-2)">需要特别提醒的是，寸止并不鼓励“为了停止而停止”。若停止位置过早导致主题表达不完整，反而会在主题契合与完成度两项失分。合理的做法是：在动手前先写下一条停止标准，例如“主体表达清楚且节奏完成一次呼吸”或“核心规则已被验证可读”，达到标准即提交，不继续追加内容。这条标准也构成了每日大赛最有价值的部分——它把训练从“做更多”转向“做得更准确”。</p>
+  </div>
+</section>
+
+<section id="flow" class="alt" aria-labelledby="flowTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">FLOW</div>
+      <h2 id="flowTitle">参赛流程：从主题公布到结果反馈</h2>
+      <p>整个流程在 24 小时内闭环，节奏清晰，适合把参与主题大赛作为每日固定练习。下面四个步骤覆盖绝大多数参与者的实际操作路径。</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>获取主题并制定停止标准</h3>
+        <p>主题公布后先做十分钟判断，明确当天要与主题回应的一到两个要点，并写下你的寸止标准。标准越具体，后续越不容易在细节中迷失。</p>
+      </li>
+      <li>
+        <h3>限时创作与阶段自查</h3>
+        <p>进入创作窗口，按自己的节奏推进。建议在中段做一次自查：当前状态是否已回应主题，是否出现与主题无关的扩展，必要时立即收缩范围。</p>
+      </li>
+      <li>
+        <h3>寸止提交</h3>
+        <p>达到停止标准即提交，不追加内容。提交时可附一句话说明你的停止理由，评审会据此理解你的判断路径，这也是寸止赛制的重要沟通环节。</p>
+      </li>
+      <li>
+        <h3>评分与复盘反馈</h3>
+        <p>结果公布后依据六个维度查看分数与评语。建议把评语整理成一句话记录，形成个人复盘库，连续数周后回看，成长轨迹会非常清晰。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="rank" aria-labelledby="rankTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">RANKING</div>
+      <h2 id="rankTitle">近七日活动榜单</h2>
+      <p>榜单综合主题契合、寸止执行与稳定性三项指标生成，用于反映参与者近期的整体节奏水平，而非单场偶然表现。</p>
+    </div>
+    <ol class="rank-list">
+      <li class="rank-item"><span class="rank-no">1</span><span class="rank-main"><strong>临江的第七稿</strong><small>连续参与 42 天 · 寸止成功率 96%</small></span><span class="rank-score">9.4</span></li>
+      <li class="rank-item"><span class="rank-no">2</span><span class="rank-main"><strong>白昼节奏组</strong><small>连续参与 31 天 · 主题契合度 9.2</small></span><span class="rank-score">9.2</span></li>
+      <li class="rank-item"><span class="rank-no">3</span><span class="rank-main"><strong>慢半拍工作室</strong><small>连续参与 28 天 · 节奏控制 9.1</small></span><span class="rank-score">9.1</span></li>
+      <li class="rank-item"><span class="rank-no">4</span><span class="rank-main"><strong>北窗记录员</strong><small>连续参与 24 天 · 创意表达突出</small></span><span class="rank-score">8.9</span></li>
+      <li class="rank-item"><span class="rank-no">5</span><span class="rank-main"><strong>零点停笔</strong><small>连续参与 19 天 · 稳定性 8.8</small></span><span class="rank-score">8.8</span></li>
+      <li class="rank-item"><span class="rank-no">6</span><span class="rank-main"><strong>短句重写者</strong><small>连续参与 17 天 · 完成度稳定</small></span><span class="rank-score">8.6</span></li>
+      <li class="rank-item"><span class="rank-no">7</span><span class="rank-main"><strong>留白练习生</strong><small>连续参与 15 天 · 寸止意识明显提升</small></span><span class="rank-score">8.5</span></li>
+    </ol>
+    <div class="action-bar">
+      <button class="act" id="submitBtn">✉️ 投稿入口</button>
+      <button class="act" id="authorBtn">👤 查看主办信息</button>
+    </div>
+  </div>
+</section>
+
+<section id="voices" class="alt" aria-labelledby="voicesTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">VOICES</div>
+      <h2 id="voicesTitle">参与者视角：他们如何理解寸止</h2>
+      <p>来自不同方向的参与者在每日主题挑战中形成了各自的节奏方法论，以下摘录若干公开分享，供你对照参考。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">画面方向</span>
+        <h3>“先决定不要什么”</h3>
+        <p>在主题为城市夜色的那天，我提前决定不加粒子、不加镜头运动，只保留主体与一条引导线。寸止提交后分数并不高，但评语说画面关系清楚，这让我意识到克制的价值。</p>
+      </article>
+      <article class="card">
+        <span class="tag">节奏方向</span>
+        <h3>“写好停止标准再动手”</h3>
+        <p>连续三周我都用同一句标准：完成一次呼吸就停。它让我不再被时间催着扩张，反而在提交时更有底气。稳定的日更比偶尔爆发的长作品更让人安心。</p>
+      </article>
+      <article class="card">
+        <span class="tag">玩法方向</span>
+        <h3>“规则越短越难”</h3>
+        <p>把核心规则压缩到一屏能读懂，是每日大赛里最考验删减的题目。删掉三条说明之后，我的一条规则终于站住了，寸止执行也变得容易判断。</p>
+      </article>
+      <article class="card">
+        <span class="tag">叙事方向</span>
+        <h3>“十秒之内讲完”</h3>
+        <p>没有对白的瞬间必须依赖节奏推进。我习惯把信息点在脑中排成三拍，第二拍结束就该停了。这样的训练让我在日常创作里也变得更果断。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="comments" aria-labelledby="commentsTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">DISCUSSION</div>
+      <h2 id="commentsTitle">主题讨论区</h2>
+      <p>围绕当日主题与寸止执行的公开讨论，点击“展开全文”可查看完整回复。</p>
+    </div>
+    <ul class="comment-list" id="commentList">
+      <li class="comment">
+        <header><h4>夜灯下的裁缝</h4><span>2026-12-03 09:12</span></header>
+        <p>今天主题里提到的“主体轮廓清晰后再停”，我理解为先保证一眼能看清，再考虑氛围。</p>
+        <div class="comment-extra">回复：赞同。轮廓清晰是一个可验证的停止标准，比“感觉差不多了”更适合寸止执行，也方便自己在复盘时核对。</div>
+      </li>
+      <li class="comment">
+        <header><h4>三段呼吸</h4><span>2026-12-03 08:40</span></header>
+        <p>连续打卡三十天之后，最大的变化是提交前不会再反复删改细节了。</p>
+        <div class="comment-extra">回复：这正是每日主题挑战想培养的能力。细节删改没有尽头，而停止标准有明确终点，长期看效率提升非常明显。</div>
+      </li>
+      <li class="comment">
+        <header><h4>北窗外的雪</h4><span>2026-12-02 21:05</span></header>
+        <p>想问问评分里的稳定性怎么统计，是不是看连续多少天表现接近？</p>
+        <div class="comment-extra">回复：稳定性主要参考相同类型主题下的多次表现差异，尺度和波动幅度。它更看重每天的基准水平，而不是某一天的高分，连续参与会被加权计入。</div>
+      </li>
+    </ul>
+    <button class="act" id="toggleComments">💬 展开全文 / 收起</button>
+  </div>
+</section>
+
+<section id="faq" class="alt" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2 id="faqTitle">常见问题</h2>
+      <p>关于 r星每日大赛主题大赛寸止的高频疑问整理如下。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>寸止是否意味着必须提前结束？</summary>
+        <div class="answer">不是。寸止强调在合适的节点停止并提交，节点由你自己设定的停止标准决定。提前结束若造成主题表达不完整，同样会影响完成度与主题契合两项评分。</div>
+      </details>
+      <details>
+        <summary>错过当日主题还能补参与吗？</summary>
+        <div class="answer">每日主题仅在当日窗口内接受提交。若错过，可查看往期主题进行自我练习，但不计入当日榜单与连续参与天数。</div>
+      </details>
+      <details>
+        <summary>提交后可以修改吗？</summary>
+        <div class="answer">创作窗口内可多次保存草稿，正式提交后不可修改。建议在提交前对照六个评分维度逐项自查，确认停止标准已达成再提交。</div>
+      </details>
+      <details>
+        <summary>评分偏低时如何有效复盘？</summary>
+        <div class="answer">优先看分数最低的两个维度，把评语整理为一句可执行的标准，例如“先保证主体可读再加氛围”。下一场主题继续沿用同一标准，观察分数变化，通常两三场就能看到改善。</div>
+      </details>
+      <details>
+        <summary>新参与者从哪个主题开始比较好？</summary>
+        <div class="answer">建议从方向清晰、范围明确的画面类或节奏类主题入手。这类主题较容易建立可验证的停止标准，有助于第一次完整体验寸止赛制。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>r星每日大赛主题大赛寸止</h3>
+        <p style="font-size:.9rem">每日主题挑战平台，以寸止赛制为核心，提供主题发布、透明评分与持续成长记录，让每日一小步成为长期积累。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于大赛</a></li>
+          <li><a href="#themes">每日主题</a></li>
+          <li><a href="#rules">寸止赛制</a></li>
+          <li><a href="#rank">活动榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与支持</h3>
+        <ul>
+          <li><a href="#flow">参赛流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">主题讨论</a></li>
+          <li><a href="#voices">参与者分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题方向</h3>
+        <ul>
+          <li><a href="#themes">画面主题</a></li>
+          <li><a href="#themes">节奏主题</a></li>
+          <li><a href="#themes">玩法主题</a></li>
+          <li><a href="#themes">叙事主题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 r星每日大赛主题大赛寸止 · 每日主题挑战站点</span>
+      <span>关键词：r星每日大赛 · 主题大赛 · 寸止</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<900){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 主题筛选
+  var chips=document.querySelectorAll('.chip');
+  var grid=document.getElementById('themeGrid');
+  var empty=document.getElementById('themeEmpty');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var currentFilter='all';
+
+  function applyFilter(){
+    var keyword=document.getElementById('searchInput').value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKey=(!keyword||text.indexOf(keyword)>-1);
+      var show=matchCat&&matchKey;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 搜索
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var keyword=document.getElementById('searchInput').value.trim();
+    if(keyword){
+      var count=cards.filter(function(c){return c.style.display!=='none';}).length;
+      showToast(count?('找到 '+count+' 个相关主题'):'没有匹配主题，请更换关键词');
+      document.getElementById('themes').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  // Toast
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10)+(liked?1:-1);
+    likeCount.textContent=n;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已赞同，感谢支持':'已取消赞同');
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'🔖 已收藏':'🔖 收藏主题';
+    showToast(saved?'主题已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：快把今日主题发给同伴');
+  });
+
+  // 弹窗工具
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // 反馈建议
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈建议',
+      '<p>如果你对当前主题说明、评分维度或寸止规则有疑问，欢迎留下建议，我们会定期整理并公开回应。</p>'+
+      '<div class="form-row"><label for="fbType">反馈类型</label>'+
+      '<input id="fbType" type="text" placeholder="例如：主题说明不清 / 评分维度建议"></div>'+
+      '<div class="form-row"><label for="fbText">具体内容</label>'+
+      '<textarea id="fbText" rows="4" placeholder="请描述你遇到的问题或建议"></textarea></div>'+
+      '<button class="btn btn-primary" id="fbSubmit" type="button">提交反馈</button>');
+    document.getElementById('fbSubmit').addEventListener('click',function(){
+      var t=document.getElementById('fbText').value.trim();
+      if(!t){showToast('请先填写反馈内容');return;}
+      closeModal();
+      showToast('反馈已收到，感谢参与每日大赛建设');
+    });
+  });
+
+  // 投稿入口
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口',
+      '<p>每日主题大赛接受参与者分享文稿与经验总结，审核通过后将展示在参与者视角板块。</p>'+
+      '<div class="form-row"><label for="subName">署名</label>'+
+      '<input id="subName" type="text" placeholder="你的署名"></div>'+
+      '<div class="form-row"><label for="subTopic">关联主题</label>'+
+      '<input id="subTopic" type="text" placeholder="例如：城市夜色的一分钟"></div>'+
+      '<div class="form-row"><label for="subText">投稿内容</label>'+
+      '<textarea id="subText" rows="4" placeholder="写下你的主题思路与寸止标准"></textarea></div>'+
+      '<button class="btn btn-primary" id="subSubmit" type="button">提交投稿</button>');
+    document.getElementById('subSubmit').addEventListener('click',function(){
+      var s=document.getElementById('subText').value.trim();
+      if(!s){showToast('投稿内容不能为空');return;}
+      closeModal();
+      showToast('投稿已提交，审核结果将通过站内提示告知');
+    });
+  });
+
+  // 主办信息弹窗
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('主办信息',
+      '<p><strong>r星每日大赛主题大赛寸止</strong>由每日主题挑战工作组运营，负责主题发布、赛制维护、评分复核与参与者支持。</p>'+
+      '<p>工作组自 2026 年起持续开放每日主题，累计上线 128 个主题方向，覆盖画面、节奏、玩法与叙事四类赛道。</p>'+
+      '<p>我们主张透明评分与克制表达，所有评分维度与权重均公开可查，评语在结果页完整展示。</p>');
+  });
+
+  // 评论区展开
+  var toggleComments=document.getElementById('toggleComments');
+  toggleComments.addEventListener('click',function(){
+    var list=document.getElementById('commentList');
+    var items=list.querySelectorAll('.comment');
+    var anyClosed=false;
+    items.forEach(function(item){if(!item.classList.contains('open'))anyClosed=true;});
+    items.forEach(function(item){
+      if(anyClosed){item.classList.add('open');}else{item.classList.remove('open');}
+    });
+    toggleComments.textContent=anyClosed?'💬 收起全文':'💬 展开全文 / 收起';
+    showToast(anyClosed?'已展开全部回复':'已收起回复内容');
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
